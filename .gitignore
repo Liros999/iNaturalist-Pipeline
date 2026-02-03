@@ -1,0 +1,9 @@
+bin/
+logs/
+venv/
+raw_data/
+archive/
+*.log
+*.pyc
+__pycache__/
+go_env/
